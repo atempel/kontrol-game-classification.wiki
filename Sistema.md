@@ -1,3 +1,6 @@
+# Classificação dos jogos
+TBD
+
 # Persona de Jogador
 ## 1. Tags de Comportamento
 Cada jogador teria tags que indicam seu estilo de jogo. Por exemplo:
