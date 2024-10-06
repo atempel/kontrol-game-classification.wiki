@@ -4,9 +4,9 @@ A ideia é tornar a experiência de descobrir novos jogos rápida e surpreendent
 
 Alguns métodos podem ser utilizados para aprimorar este estudo:
 
-Pesquisas para entender como o jogador percebe os jogos e iluminar a classificação.
-Treinar IA para auxiliar na classificação, analisando grandes volumes de dados.
-Documentar todas as descobertas e organizar os resultados de maneira clara, voltada para motores de busca.
-Estabelecer semânticas e taxonomias para os jogos.
-Criar definições e regras a serem seguidas, garantindo consistência.
-Definir personas para os jogadores, provavelmente várias, o máximo possível.
+* Pesquisas para entender como o jogador percebe os jogos e iluminar a classificação.
+* Treinar IA para auxiliar na classificação, analisando grandes volumes de dados.
+* Documentar todas as descobertas e organizar os resultados de maneira clara, voltada para motores de busca.
+* Estabelecer semânticas e taxonomias para os jogos.
+* Criar definições e regras a serem seguidas, garantindo consistência.
+* Definir personas para os jogadores, provavelmente várias, o máximo possível.
